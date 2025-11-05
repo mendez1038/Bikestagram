@@ -1,0 +1,50 @@
+img.avatar{width: 150px;display: block;margin: 0 auto;border: 1px solid #000;border-radius: 50%;overflow: hidden;}
+.nav-item img.avatar {width: 50px;}
+.card-header img.avatar {width: 45px;display: inline-block;}
+.card-header .link-profile {
+    text-decoration: none;
+    color: inherit;
+}
+.card-header .link-profile:hover div {
+    text-decoration: underline;
+}
+.description .link-profile {
+    text-decoration: none;
+    color: inherit;
+}
+.description .link-profile:hover span {
+    text-decoration: underline;
+}
+.date-profile{font-size: 10px;}
+@keyframes pop-bounce {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.4);
+    }
+
+    60% {
+        transform: scale(0.9);
+    }
+
+    80% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.heart-anim {
+    animation: pop-bounce 0.5s cubic-bezier(0.22, 1.61, 0.36, 1);
+}
+.btn-like {
+    transition: filter 0.3s;
+}
+
+.btn-like.heart-anim {
+    filter: drop-shadow(0 0 8px rgba(255, 0, 0, 0.7));
+}
